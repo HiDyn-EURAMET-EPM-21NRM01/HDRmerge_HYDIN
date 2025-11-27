@@ -1,0 +1,16 @@
+﻿# Fichiers temporaires MATLAB
+*.asv
+*.m~
+*.autosave
+*.log
+# Fichiers binaires lourds
+*.slx
+*.mdl
+*.mex*
+# Dossiers de projet / sauvegardes
+*.backup
+*.prj
+*.mlproj
+# Système
+Thumbs.db
+.DS_Store
