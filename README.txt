@@ -69,4 +69,4 @@ See the LICENSE file for full details.
 © 2025 EPM 21NRM01 HiDyn
 
 % Repository %
-https://github.com/LGevaux-CNAM/HDRmerge_HIDYN
+https://github.com/HiDyn-EURAMET-EPM-21NRM01/HDRmerge_HYDIN

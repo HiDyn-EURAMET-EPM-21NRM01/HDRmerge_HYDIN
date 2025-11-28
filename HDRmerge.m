@@ -66,11 +66,11 @@
 %  See the LICENSE file in the project root for full license text.
 %
 %  GITHUB REPO:
-%  https://github.com/LGevaux-CNAM/HDRmerge_HIDYN
-%
+%  https://github.com/HiDyn-EURAMET-EPM-21NRM01/HDRmerge_HYDIN.git%
 %  FULL DOCUMENTATION with useful technical details
 %  https://hal
 %  DOI: 
+%
 % ========================================================================
 %% ===== 1. Camera, luminous responsivity, file type and thresholds =====
 list = {'Camera 1', 'Camera 2', 'Camera 3 (.CR2)'};  % fixed label
